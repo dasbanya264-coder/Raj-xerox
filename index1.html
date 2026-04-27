@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xerox Shop</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
+
+<style>
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  max-width: 350px;
+  margin: auto;
+  padding: 20px;
+  background: #1e293b;
+  border-radius: 15px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 6px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 10px;
+}
+
+.green { background: #22c55e; color: white; }
+.red { background: red; color: white; }
+
+img { margin-top: 10px; }
+
+.list {
+  background: #334155;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Xerox Shop</h2>
+
+<input type="text" id="name" placeholder="Customer Name">
+
+<p>Xerox (₹2)</p>
+<input type="number" id="x1">
+
+<p>Double Xerox (₹4)</p>
+<input type="number" id="x2">
+
+<p>Color Xerox (₹10)</p>
+<input type="number" id="x3">
+
+<p>Print (₹5)</p>
+<input type="number" id="x4">
+
+<h4>Photo</h4>
+<input type="number" id="p1" placeholder="3 copy (₹25)">
+<input type="number" id="p2" placeholder="6 copy (₹40)">
+
+<button class="green" onclick="calculate()">Calculate</button>
+
+<h3 id="total">Total: ₹0</h3>
+
+<img id="qr" width="200">
+
+<br>
+
+<input type="text" id="phone" placeholder="WhatsApp Number">
+
+<button class="green" onclick="sendBill()">Send WhatsApp</button>
+<button class="green" onclick="shareQR()">Share QR</button>
+
+<button class="green" onclick="saveDue()">Save Due</button>
+<button class="red" onclick="clearAll()">Clear</button>
+
+<div id="dueList"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
